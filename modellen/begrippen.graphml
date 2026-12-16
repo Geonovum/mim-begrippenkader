@@ -401,7 +401,7 @@
                             visible="true"
                             width="65.541015625"
                             x="2.0"
-                            y="30.1328125">Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten].<y:LabelModel>
+                            y="30.1328125">Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten] of [relaties].<y:LabelModel>
                      <y:ErdAttributesNodeLabelModel/>
                   </y:LabelModel>
                   <y:ModelParameter>
@@ -527,6 +527,55 @@
             </y:GenericNode>
          </data>
       </node>
+      <node id="http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject">
+         <data key="d3">http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject</data>
+         <data key="d6">
+            <y:GenericNode configuration="com.yworks.entityRelationship.big_entity">
+               <y:Geometry height="90.0" width="80.0" x="637.0" y="277.0"/>
+               <y:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+               <y:BorderStyle color="#000000" type="line" width="1.0"/>
+               <y:NodeLabel alignment="center" autoSizePolicy="node_width" backgroundColor="#B7C9E3"
+                            configuration="CroppingLabel"
+                            fontFamily="Dialog"
+                            fontSize="12"
+                            fontStyle="plain"
+                            hasLineColor="false"
+                            height="18.1328125"
+                            horizontalTextPosition="center"
+                            iconTextGap="4"
+                            modelName="internal"
+                            modelPosition="t"
+                            textColor="#000000"
+                            verticalTextPosition="bottom"
+                            visible="true"
+                            width="44.25390625"
+                            x="17.873046875"
+                            y="4.0">Afhankelijk domeinobject</y:NodeLabel>
+               <y:NodeLabel alignment="left" autoSizePolicy="node_size" configuration="CroppingLabel"
+                            fontFamily="Dialog"
+                            fontSize="12"
+                            fontStyle="plain"
+                            hasBackgroundColor="false"
+                            hasLineColor="false"
+                            height="46.3984375"
+                            horizontalTextPosition="center"
+                            iconTextGap="4"
+                            modelName="custom"
+                            textColor="#000000"
+                            verticalTextPosition="top"
+                            visible="true"
+                            width="65.541015625"
+                            x="2.0"
+                            y="30.1328125">Een afhankelijk domeinobject is een [domeinobject] met een eigen identiteit die gedeeltelijk volgt uit de samenhang met een ander [domeinobject]<y:LabelModel>
+                     <y:ErdAttributesNodeLabelModel/>
+                  </y:LabelModel>
+                  <y:ModelParameter>
+                     <y:ErdAttributesNodeLabelModelParameter/>
+                  </y:ModelParameter>
+               </y:NodeLabel>
+            </y:GenericNode>
+         </data>
+      </node>
       <node id="http://begrippen.mim-standaard.nl/mimbegrip/IdentificerendKenmerk">
          <data key="d3">http://begrippen.mim-standaard.nl/mimbegrip/IdentificerendKenmerk</data>
          <data key="d6">
@@ -575,7 +624,7 @@
                             visible="true"
                             width="65.541015625"
                             x="2.0"
-                            y="30.1328125">Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] mede kan worden vastgesteld<y:LabelModel>
+                            y="30.1328125">Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] of [relatie], zo nodig in combinatie met andere [identificerende kenmerken] kan worden vastgesteld<y:LabelModel>
                      <y:ErdAttributesNodeLabelModel/>
                   </y:LabelModel>
                   <y:ModelParameter>
@@ -633,7 +682,7 @@
                             visible="true"
                             width="65.541015625"
                             x="2.0"
-                            y="30.1328125">Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] uniek kan worden vastgesteld<y:LabelModel>
+                            y="30.1328125">Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] of [relatie] uniek kan worden vastgesteld<y:LabelModel>
                      <y:ErdAttributesNodeLabelModel/>
                   </y:LabelModel>
                   <y:ModelParameter>
@@ -807,7 +856,7 @@
                             visible="true"
                             width="65.541015625"
                             x="2.0"
-                            y="30.1328125">Een relatie is een verbintenis tussen [domeinobjecten]<y:LabelModel>
+                            y="30.1328125">Een relatie is een verbintenis tussen [domeinobjecten] met een identiteit die volgt uit de verbintenis<y:LabelModel>
                      <y:ErdAttributesNodeLabelModel/>
                   </y:LabelModel>
                   <y:ModelParameter>
@@ -1793,7 +1842,7 @@
                             visible="true"
                             width="65.541015625"
                             x="2.0"
-                            y="30.1328125">Een domeinobject is een onderscheidbaar en identificeerbaar iets in de beschouwde werkelijkheid<y:LabelModel>
+                            y="30.1328125">Een domeinobject is een onderscheidbaar en identificeerbaar iets met een eigen identiteit in de beschouwde werkelijkheid<y:LabelModel>
                      <y:ErdAttributesNodeLabelModel/>
                   </y:LabelModel>
                   <y:ModelParameter>
@@ -2771,6 +2820,80 @@
                             ratio="0.5"
                             textColor="#000000"
                             visible="true">omvat<y:LabelModel>
+                     <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+                  </y:LabelModel>
+                  <y:ModelParameter>
+                     <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="center"
+                                                     ratio="0.5"
+                                                     segment="0"/>
+                  </y:ModelParameter>
+                  <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute"
+                                                  angleRotationOnRightSide="co"
+                                                  distance="-1.0"
+                                                  frozen="true"
+                                                  placement="anywhere"
+                                                  side="anywhere"
+                                                  sideReference="relative_to_edge_flow"/>
+               </y:EdgeLabel>
+               <y:BendStyle smoothed="false"/>
+            </y:PolyLineEdge>
+         </data>
+      </edge>
+      <edge source="http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject"
+            target="http://begrippen.mim-standaard.nl/mimbegrip/Domeinobject">
+         <data key="d7">urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjecthttp://www.w3.org/2004/02/skos/core#relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject</data>
+         <data key="d10">
+            <y:PolyLineEdge>
+               <y:LineStyle color="#000000" type="line" width="1.0"/>
+               <y:Arrows source="none" target="standard"/>
+               <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" configuration="AutoFlippingLabel"
+                            distance="2.0"
+                            fontFamily="Dialog"
+                            fontSize="12"
+                            fontStyle="plain"
+                            hasLineColor="false"
+                            modelName="custom"
+                            preferredPlacement="anywhere"
+                            ratio="0.5"
+                            textColor="#000000"
+                            visible="true">is gerelateerd aan<y:LabelModel>
+                     <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+                  </y:LabelModel>
+                  <y:ModelParameter>
+                     <y:SmartEdgeLabelModelParameter angle="0.0" distance="30.0" distanceToCenter="true" position="center"
+                                                     ratio="0.5"
+                                                     segment="0"/>
+                  </y:ModelParameter>
+                  <y:PreferredPlacementDescriptor angle="0.0" angleOffsetOnRightSide="0" angleReference="absolute"
+                                                  angleRotationOnRightSide="co"
+                                                  distance="-1.0"
+                                                  frozen="true"
+                                                  placement="anywhere"
+                                                  side="anywhere"
+                                                  sideReference="relative_to_edge_flow"/>
+               </y:EdgeLabel>
+               <y:BendStyle smoothed="false"/>
+            </y:PolyLineEdge>
+         </data>
+      </edge>
+      <edge source="http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject"
+            target="http://begrippen.mim-standaard.nl/mimbegrip/Domeinobject">
+         <data key="d7">urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjecthttp://purl.org/iso25964/skos-thes#broaderGenerichttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject</data>
+         <data key="d10">
+            <y:PolyLineEdge>
+               <y:LineStyle color="#000000" type="line" width="1.0"/>
+               <y:Arrows source="none" target="white_delta"/>
+               <y:EdgeLabel alignment="center" backgroundColor="#FFFFFF" configuration="AutoFlippingLabel"
+                            distance="2.0"
+                            fontFamily="Dialog"
+                            fontSize="12"
+                            fontStyle="plain"
+                            hasLineColor="false"
+                            modelName="custom"
+                            preferredPlacement="anywhere"
+                            ratio="0.5"
+                            textColor="#000000"
+                            visible="true">is specialisatie van<y:LabelModel>
                      <y:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
                   </y:LabelModel>
                   <y:ModelParameter>

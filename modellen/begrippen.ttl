@@ -67,7 +67,7 @@ mimbegrip:Domeinobject a skos:Concept;
   rdfs:label "Domeinobject"@nl;
   skos:prefLabel "Domeinobject"@nl;
   skos:inScheme schema:Beschouwingsdomein;
-  skos:definition "Een domeinobject is een onderscheidbaar en identificeerbaar iets in de beschouwde werkelijkheid"@nl;
+  skos:definition "Een domeinobject is een onderscheidbaar en identificeerbaar iets met een eigen identiteit in de beschouwde werkelijkheid"@nl;
   skos:related mimbegrip:Beschouwingsdomein;
 .
 term:domeinobject skosxl:literalForm "domeinobject";
@@ -75,11 +75,20 @@ term:domeinobject skosxl:literalForm "domeinobject";
 .
 term:domeinobjecten skosxl:literalForm "domeinobjecten".
 
+mimbegrip:AfhankelijkDomeinobject a skos:Concept;
+  rdfs:label "Afhankelijk domeinobject"@nl;
+  skos:prefLabel "Afhankelijk domeinobject"@nl;
+  skos:inScheme schema:Beschouwingsdomein;
+  skos:definition "Een afhankelijk domeinobject is een [domeinobject] met een eigen identiteit die gedeeltelijk volgt uit de samenhang met een ander [domeinobject]"@nl;
+  skosthes:broaderGeneric mimbegrip:Domeinobject;
+  skos:related mimbegrip:Domeinobject;
+.
+
 mimbegrip:Kenmerk a skos:Concept;
   rdfs:label "Kenmerk"@nl;
   skos:prefLabel "Kenmerk"@nl;
   skos:inScheme schema:Beschouwingsdomein;
-  skos:definition "Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten]."@nl;
+  skos:definition "Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten] of [relaties]."@nl;
   skos:related mimbegrip:Domeinobject;
 .
 term:kenmerk skosxl:literalForm "kenmerk";
@@ -91,7 +100,7 @@ mimbegrip:IdentificerendKenmerk a skos:Concept;
   rdfs:label "Identificerend kenmerk"@nl;
   skos:prefLabel "Identificerend kenmerk"@nl;
   skos:inScheme schema:Beschouwingsdomein;
-  skos:definition "Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] mede kan worden vastgesteld"@nl;
+  skos:definition "Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] of [relatie], zo nodig in combinatie met andere [identificerende kenmerken] kan worden vastgesteld"@nl;
   skos:scopeNote "Het gaat bij de identificatie of dit domeinobject er eentje is (dus niet twee), dat het zo-eentje (en niet iets anders) is en dat het ook die ene is (en niet een andere). Het is denkbaar dat meerdere identificerende kenmerken gezamenlijk nodig zijn."@nl;
   skosthes:broaderGeneric mimbegrip:Kenmerk;
   skos:related mimbegrip:Domeinobject;
@@ -105,7 +114,7 @@ mimbegrip:Identificator a skos:Concept;
   rdfs:label "Identificator"@nl;
   skos:prefLabel "Identificator"@nl;
   skos:inScheme schema:Beschouwingsdomein;
-  skos:definition "Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] uniek kan worden vastgesteld"@nl;
+  skos:definition "Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] of [relatie] uniek kan worden vastgesteld"@nl;
   skosthes:narrowerPartitive mimbegrip:IdentificerendKenmerk;
   skos:related mimbegrip:Domeinobject;
 .
@@ -216,7 +225,7 @@ mimbegrip:Relatie a skos:Concept;
   rdfs:label "Relatie"@nl;
   skos:prefLabel "Relatie"@nl;
   skos:inScheme schema:Beschouwingsdomein;
-  skos:definition "Een relatie is een verbintenis tussen [domeinobjecten]"@nl;
+  skos:definition "Een relatie is een verbintenis tussen [domeinobjecten] met een identiteit die volgt uit de verbintenis"@nl;
   skos:related mimbegrip:Domeinobject;
 .
 term:relatie skosxl:literalForm "relatie";
