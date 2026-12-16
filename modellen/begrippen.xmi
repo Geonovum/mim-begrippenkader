@@ -114,7 +114,7 @@
                           name="Kenmerk"
                           visibility="public">
             <ownedComment xmi:id="-def1"
-                          body="Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten]."/>
+                          body="Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten] of [relaties]."/>
             <ownedAttribute xmi:type="uml:Property"
                             xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/Kenmerkskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"
                             visibility="public"
@@ -182,11 +182,34 @@
             </ownedAttribute>
          </packagedElement>
          <packagedElement xmi:type="uml:Class"
+                          xmi:id="http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject"
+                          name="Afhankelijk domeinobject"
+                          visibility="public">
+            <ownedComment xmi:id="-def1"
+                          body="Een afhankelijk domeinobject is een [domeinobject] met een eigen identiteit die gedeeltelijk volgt uit de samenhang met een ander [domeinobject]"/>
+            <ownedAttribute xmi:type="uml:Property"
+                            xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"
+                            visibility="public"
+                            association="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"
+                            isStatic="false"
+                            isReadOnly="false"
+                            isDerived="false"
+                            isOrdered="false"
+                            isUnique="true"
+                            isDerivedUnion="false"
+                            aggregation="none">
+               <type xmi:idref="http://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"/>
+            </ownedAttribute>
+            <generalization xmi:type="uml:Generalization"
+                            xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskosthes:broaderGenerichttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"
+                            general="http://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"/>
+         </packagedElement>
+         <packagedElement xmi:type="uml:Class"
                           xmi:id="http://begrippen.mim-standaard.nl/mimbegrip/IdentificerendKenmerk"
                           name="Identificerend kenmerk"
                           visibility="public">
             <ownedComment xmi:id="-def1"
-                          body="Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] mede kan worden vastgesteld"/>
+                          body="Een identificerend kenmerk is een [kenmerk] waarmee de identiteit van een [domeinobject] of [relatie], zo nodig in combinatie met andere [identificerende kenmerken] kan worden vastgesteld"/>
             <ownedAttribute xmi:type="uml:Property"
                             xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/IdentificerendKenmerkskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"
                             visibility="public"
@@ -209,7 +232,7 @@
                           name="Identificator"
                           visibility="public">
             <ownedComment xmi:id="-def1"
-                          body="Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] uniek kan worden vastgesteld"/>
+                          body="Een identificator is een geheel van één of meerdere [identificerende kenmerken] waarmee de identiteit van een [domeinobject] of [relatie] uniek kan worden vastgesteld"/>
             <ownedAttribute xmi:type="uml:Property"
                             xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/Identificatorskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"
                             visibility="public"
@@ -307,7 +330,8 @@
                           xmi:id="http://begrippen.mim-standaard.nl/mimbegrip/Relatie"
                           name="Relatie"
                           visibility="public">
-            <ownedComment xmi:id="-def1" body="Een relatie is een verbintenis tussen [domeinobjecten]"/>
+            <ownedComment xmi:id="-def1"
+                          body="Een relatie is een verbintenis tussen [domeinobjecten] met een identiteit die volgt uit de verbintenis"/>
             <ownedAttribute xmi:type="uml:Property"
                             xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/Relatieskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"
                             visibility="public"
@@ -771,7 +795,7 @@
                           name="Domeinobject"
                           visibility="public">
             <ownedComment xmi:id="-def1"
-                          body="Een domeinobject is een onderscheidbaar en identificeerbaar iets in de beschouwde werkelijkheid"/>
+                          body="Een domeinobject is een onderscheidbaar en identificeerbaar iets met een eigen identiteit in de beschouwde werkelijkheid"/>
             <ownedAttribute xmi:type="uml:Property"
                             xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/Domeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Beschouwingsdomein:trgt"
                             visibility="public"
@@ -1176,6 +1200,26 @@
                       isDerivedUnion="false"
                       aggregation="none">
                <type xmi:idref="http://begrippen.mim-standaard.nl/mimbegrip/Gegevensgroep"/>
+            </ownedEnd>
+         </packagedElement>
+         <packagedElement xmi:type="uml:Association"
+                          xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"
+                          name="skos:related"
+                          visibility="public">
+            <memberEnd xmi:idref="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:trgt"/>
+            <memberEnd xmi:idref="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:src"/>
+            <ownedEnd xmi:type="uml:Property"
+                      xmi:id="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject:src"
+                      visibility="public"
+                      association="urn:md5:http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobjectskos:relatedhttp://begrippen.mim-standaard.nl/mimbegrip/Domeinobject"
+                      isStatic="false"
+                      isReadOnly="false"
+                      isDerived="false"
+                      isOrdered="false"
+                      isUnique="true"
+                      isDerivedUnion="false"
+                      aggregation="none">
+               <type xmi:idref="http://begrippen.mim-standaard.nl/mimbegrip/AfhankelijkDomeinobject"/>
             </ownedEnd>
          </packagedElement>
          <packagedElement xmi:type="uml:Association"

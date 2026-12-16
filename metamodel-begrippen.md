@@ -2,6 +2,14 @@
 
 ## Beschouwingsdomein
 
+### Afhankelijk domeinobject
+
+> Een afhankelijk [domeinobject](#domeinobject) is een [domeinobject](#domeinobject) met een eigen identiteit die gedeeltelijk volgt uit de samenhang met een ander [domeinobject](#domeinobject)
+
+Specialisatie van: [Domeinobject](#domeinobject)
+
+Gerelateerd: [Domeinobject](#domeinobject)
+
 ### Beschouwingsdomein
 
 Alternatieve aanduiding: *Universe of discourse*, *Domein*, *Beschouwde domein*
@@ -40,7 +48,7 @@ Gerelateerd: [Waarde](#waarde)
 
 ### Domeinobject
 
-> Een domeinobject is een onderscheidbaar en identificeerbaar iets in de beschouwde werkelijkheid
+> Een domeinobject is een onderscheidbaar en identificeerbaar iets met een eigen identiteit in de beschouwde werkelijkheid
 
 Gerelateerd: [Beschouwingsdomein](#beschouwingsdomein)
 
@@ -54,7 +62,7 @@ Gerelateerd: [Waarde](#waarde)
 
 ### Identificator
 
-> Een identificator is een geheel van één of meerdere [identificerende kenmerken](#identificerend-kenmerk) waarmee de identiteit van een [domeinobject](#domeinobject) uniek kan worden vastgesteld
+> Een identificator is een geheel van één of meerdere [identificerende kenmerken](#identificerend-kenmerk) waarmee de identiteit van een [domeinobject](#domeinobject) of [relatie](#relatie) uniek kan worden vastgesteld
 
 Omvat: [Identificerend kenmerk](#identificerend-kenmerk)
 
@@ -62,7 +70,7 @@ Gerelateerd: [Domeinobject](#domeinobject)
 
 ### Identificerend kenmerk
 
-> Een identificerend [kenmerk](#kenmerk) is een [kenmerk](#kenmerk) waarmee de identiteit van een [domeinobject](#domeinobject) mede kan worden vastgesteld
+> Een identificerend [kenmerk](#kenmerk) is een [kenmerk](#kenmerk) waarmee de identiteit van een [domeinobject](#domeinobject) of [relatie](#relatie), zo nodig in combinatie met andere [identificerende kenmerken](#identificerend-kenmerk) kan worden vastgesteld
 
 Toelichting: Het gaat bij de identificatie of dit domeinobject er eentje is (dus niet twee), dat het zo-eentje (en niet iets anders) is en dat het ook die ene is (en niet een andere). Het is denkbaar dat meerdere identificerende kenmerken gezamenlijk nodig zijn.
 
@@ -72,7 +80,7 @@ Gerelateerd: [Domeinobject](#domeinobject)
 
 ### Kenmerk
 
-> Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten](#domeinobject).
+> Een kenmerk is een verschijnsel dat toegekend kan worden aan bepaalde [domeinobjecten](#domeinobject) of [relaties](#relatie).
 
 Gerelateerd: [Domeinobject](#domeinobject)
 
@@ -84,7 +92,7 @@ Toelichting: Hierbij is een aanduiding een tekenreeks of aaneenschakeling van me
 
 ### Relatie
 
-> Een relatie is een verbintenis tussen [domeinobjecten](#domeinobject)
+> Een relatie is een verbintenis tussen [domeinobjecten](#domeinobject) met een identiteit die volgt uit de verbintenis
 
 Gerelateerd: [Domeinobject](#domeinobject)
 
